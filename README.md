@@ -4,6 +4,10 @@
 
 react와 javascript를 깊게 이해하고 싶어 시작한 프로젝트입니다.
 
+## 참고
+
+[Build your own React](https://pomb.us/build-your-own-react) 를 참고하여 학습 했습니다.
+
 ## 구현 목표 기능
 
 1. 렌더링 기능 구현
